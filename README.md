@@ -1,4 +1,4 @@
-# LapakKampus
+<img width="1209" height="2553" alt="Screenshot_20261127_185101" src="https://github.com/user-attachments/assets/0496dd46-6b01-42f7-9cf3-22b0cc23a66f" /># LapakKampus
 
 Aplikasi marketplace jual beli barang bekas antar mahasiswa di lingkungan kampus,
 dibuat dengan Flutter menggunakan arsitektur berlapis (View, ViewModel, Repository, Service).
@@ -60,17 +60,24 @@ lib/
 
 | Beranda | Barang | Janji COD | Info |
 |---|---|---|---|
-| ![Beranda]() | ![Barang](screenshots/barang.png) | ![Janji COD](screenshots/janji_cod.png) | ![Info](screenshots/info.png) |
+| ![Beranda](<img width="1209" height="2553" alt="Screenshot_20261127_185101" src="https://github.com/user-attachments/assets/c14c79fe-1872-4d84-a698-658b84556185" />
+) | ![Barang](<img width="1209" height="2553" alt="Screenshot_20261127_185159" src="https://github.com/user-attachments/assets/43624834-9a15-4d9e-a740-efa1cda43705" />
+) | ![Janji COD](<img width="1209" height="2553" alt="Screenshot_20261127_185206" src="https://github.com/user-attachments/assets/3f6f42b7-b4a4-44ac-b4e7-ecd2df62970c" />
+) | ![Info](<img width="1209" height="2553" alt="Screenshot_20261127_185215" src="https://github.com/user-attachments/assets/26ccdc67-f4ee-4198-a99e-cbbc3b0de10c" />
+) |
 
 ### Beranda Sebelum dan Sesudah Item Dicentang
 
 | Sebelum | Sesudah |
 |---|---|
-| ![Sebelum](screenshots/beranda_sebelum.png) | ![Sesudah](screenshots/beranda_sesudah.png) |
+| ![Sebelum](<img width="1209" height="2553" alt="Screenshot_20261127_185237" src="https://github.com/user-attachments/assets/9dec51a6-ad6b-46a3-a1f4-e5400478a3c0" />
+) | ![Sesudah](<img width="1209" height="2553" alt="Screenshot_20261127_185249" src="https://github.com/user-attachments/assets/5d6844f9-10e9-413a-bcde-2d2c034c57e6" />
+) |
 
 ## Hasil `flutter test`
 
-![Hasil flutter test](screenshots/flutter_test.png)
+![Hasil flutter test](<img width="1272" height="353" alt="Screenshot 2026-11-27 190109" src="https://github.com/user-attachments/assets/476cc9de-a4d7-46d1-a9a1-0309d4a91929" />
+)
 
 ## Cara Menjalankan
 
