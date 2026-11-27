@@ -76,8 +76,7 @@ lib/
 
 ## Hasil `flutter test`
 
-![Hasil flutter test](<img width="1272" height="353" alt="Screenshot 2026-11-27 190109" src="https://github.com/user-attachments/assets/476cc9de-a4d7-46d1-a9a1-0309d4a91929" />
-)
+![Hasil flutter test](<img width="1272" height="353" alt="Screenshot 2026-11-27 190109" src="https://github.com/user-attachments/assets/e84d5567-e572-4697-9ed6-90d90cd95b23" />)
 
 ## Cara Menjalankan
 
