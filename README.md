@@ -1,4 +1,4 @@
-<img width="1209" height="2553" alt="Screenshot_20261127_185101" src="https://github.com/user-attachments/assets/0496dd46-6b01-42f7-9cf3-22b0cc23a66f" /># LapakKampus
+# LapakKampus
 
 Aplikasi marketplace jual beli barang bekas antar mahasiswa di lingkungan kampus,
 dibuat dengan Flutter menggunakan arsitektur berlapis (View, ViewModel, Repository, Service).
